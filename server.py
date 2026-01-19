@@ -1,0 +1,1 @@
+Runs the WebSocket server to handle multiple client connections and message routing.

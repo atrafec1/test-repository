@@ -1,0 +1,1 @@
+Provides the terminal interface for users to connect, send, and receive messages.
